@@ -9,6 +9,7 @@ import {
   Window,
   WindowBody,
 } from "../styles/Common.styles";
+import myResume from "../assets/Abdullah_resume.pdf"
 import { WindowHeader } from "../helpers";
 
 function About() {
@@ -28,10 +29,10 @@ function About() {
             </Copy>
             <Copy>
               My everyday toolkit includes JavaScript, React, Node.js, modern
-              CSS, and databases. I’m always exploring better ways to turn
+              CSS, and databases. I'm always exploring better ways to turn
               complex problems into simple interfaces.
             </Copy>
-            <Button href="/abdullah-ansari-resume.txt" download>
+            <Button href={myResume} download="Abdullah_resume.pdf">
               Resume <span aria-hidden="true">⇩</span>
             </Button>
           </div>
