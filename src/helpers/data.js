@@ -1,24 +1,34 @@
 export const projects = [
   {
     number: "01",
-    title: "Get Healthy",
+    title: "Jobify",
     description:
-      "Get Healthy is built using React and Scss. It takes value from the input box and fetches data of that keyword using an API. It also has filters.",
-    stack: ["React", "SCSS"],
+      "Fullstack application built using MERN stack for job tacking.",
+    stack: ["ReactJS", "MongoDB", "NodeJS", "ExpressJS"],
     palette: ["#f2c94c", "#eb5757", "#2f80ed"],
-    liveLink: "https://getmerecipe.netlify.app/",
-    repoLink: "https://github.com/AnsariAbdullah/recipe-app",
+    liveLink: "https://jobify-nst9.onrender.com/",
+    repoLink: "https://github.com/AnsariAbdullah/jobify",
   },
   {
     number: "02",
-    title: "Hacker News",
+    title: "Get Healthy",
     description:
-      "Hacker News clone built React, axios, bootstrap, sass, react-router.",
-    stack: ["React", "Axios", "Bootstrap", "SASS", "react-router"],
+      "Get Healthy is built using React and Scss. It takes value from the input box and fetches data of that keyword using an API. It also has filters.",
+    stack: ["ReactJS", "SCSS"],
     palette: ["#56ccf2", "#6fcf97", "#9b51e0"],
-    liveLink: "https://hackerrr-news.netlify.app/",
-    repoLink: "https://github.com/AnsariAbdullah/hacker-news",
+    liveLink: "https://getmerecipe.netlify.app/",
+    repoLink: "https://github.com/AnsariAbdullah/recipe-app",
   },
+  // {
+  //   number: "02",
+  //   title: "Hacker News",
+  //   description:
+  //     "Hacker News clone built React, axios, bootstrap, sass, react-router.",
+  //   stack: ["React", "Axios", "Bootstrap", "SASS", "react-router"],
+  //   palette: ["#56ccf2", "#6fcf97", "#9b51e0"],
+  //   liveLink: "https://hackerrr-news.netlify.app/",
+  //   repoLink: "https://github.com/AnsariAbdullah/hacker-news",
+  // },
   {
     number: "03",
     title: "My Book List App",
